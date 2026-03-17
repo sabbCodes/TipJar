@@ -4,7 +4,7 @@
     "slug": "TipJar",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./tipjarlogo.png",
     "userInterfaceStyle": "dark",
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -18,7 +18,7 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
+        "foregroundImage": "./assets/tipjarlogo-padded.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
@@ -26,7 +26,7 @@
       "package": "com.anonymous.TipJar"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./tipjarlogo.png"
     }
   }
 }
